@@ -1,0 +1,52 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "title": "《斥醫斷》（畑惟和著，寶曆十二年序，千葉大學附屬圖書館亥鼻分館，國書 300055444） / Seki idan — Hata Korekazu’s Critique of Yoshimasu’s Idan in Edo Japan (Preface dated 1762)",
+  "url": "https://github.com/poplolioi11/chiba-300055444-seki-idan/releases/tag/v0.2.1",
+  "version": "0.2.1",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "江戶時代",
+    "Edo period",
+    "漢方醫學",
+    "Kampo medicine",
+    "醫學論爭",
+    "Medical controversy",
+    "醫學倫理",
+    "Medical ethics",
+    "醫師責任",
+    "Physician responsibility",
+    "醫學經典",
+    "Medical classics",
+    "醫學教育",
+    "Medical education",
+    "傷寒論",
+    "Shanghan lun",
+    "吉益東洞",
+    "Yoshimasu Tōdō",
+    "畑惟和",
+    "Hata Korekazu",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "片假名",
+    "Katakana",
+    "數位人文",
+    "Digital humanities",
+    "古籍轉錄",
+    "Historical text transcription"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055444-seki-idan",
+  "license": "CC-BY-4.0"
+}

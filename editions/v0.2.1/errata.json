@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25649831",
+  "concept_doi": "10.5281/zenodo.25649752",
+  "base_archive_sha256": "fbb87022ce92b3696d141cb67e9db84e1d4727737b085e7edc920e850db3f8bb",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 39,
+      "unit": "039L05",
+      "start": 12,
+      "end": 13,
+      "before": "殼",
+      "after": "殻",
+      "decision": "採用",
+      "reason": "枳下左部冖下直入几，接殳，未見中間橫。",
+      "source_image_sha256": "ab4dd860aa34d843f41f43465903bb1cba4c891afb792a5836d7fec26e2428f9",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055444/v4/CBUL/CBUL-11061/CBUL-11061-00038.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1408,
+        637,
+        1638,
+        3056
+      ],
+      "bbox_image_sha256": "ab4dd860aa34d843f41f43465903bb1cba4c891afb792a5836d7fec26e2428f9"
+    }
+  ]
+}
